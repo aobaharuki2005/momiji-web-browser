@@ -45,7 +45,3 @@
 > - Betterfox: https://github.com/yokoffing/Betterfox. Optimize Momiji/Firefox by overriding some default settings values with customized `user.js`.
 > - Vorapis V3: https://addons.mozilla.org/en-US/firefox/addon/v3-get-old-youtube-layout/. Get old Youtube appearances which reduces CPU and GPU load considerably.
 > - Enhanced h264ify: https://addons.mozilla.org/en-US/firefox/addon/enhanced-h264ify/. Allow you to choose preferred video codes to play on Youtube. H264 is most preferrable for old devices, however this may not work for all clips, especially new high-quality one. 
-
-# Source code
-- Momiji: https://github.com/aobaharuki2005/firefox/tree/v153.8.0esr-mj
-- OpenWV: https://github.com/aobaharuki2005/openwv/tree/v1.1.4-patched
